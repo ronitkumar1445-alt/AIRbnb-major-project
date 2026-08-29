@@ -1,0 +1,56 @@
+<% layout("/layouts/boilerplate")%>
+<body><h1>Edit Listing</h1>
+        <form method="POST" action="/listings/<%= listing._id %>?_method=PUT" class="needs-validation" novalidate>
+                <div>   
+                        
+                        <div class="mb-3">
+                         <label for="Title" class="form-label">Title</label><br>
+                         <input type="text" name="listing[title]"  value="<%= listing.title %>" class="form-control" required>
+                         <div class=valid-feedback">
+                         Please enter valid title name
+                        </div>
+                        </div>
+
+                        <div class="mb-3">
+                         <label for="Image-Link" class="form-label">Image-Link</label><br>
+                         <input type="text" name="listing[image]"  value="<%= listing.image %>" class="form-control">
+                        </div>
+
+                        <div class="mb-3">
+                          <label for="description" class="form-label">Description</label><br>
+                          <input type="text" name="listing[description]" value="<%= listing.description %> " class="form-control" required>
+                          <div class="invalid-feedback">
+                         Please enter valid description
+                        </div>
+                        </div>
+
+                        <div class="mb-3">
+                         <label for="price" class="form-label">Price</label><br>
+                         <input type="number" name="listing[price]"  value="<%= listing.price %>" class="form-control" required>
+                         <div class="invalid-feedback">
+                         Please enter valid price
+                        </div>
+                        </div>
+
+                        <div class="mb-3">
+                         <label for="location" class="form-label">Location</label><br>
+                         <input type="text" name="listing[location]"  value="<%= listing.location %>" class="form-control" required>
+                         <div class="valid-feedback">
+                         good location
+                        </div>
+                        </div>
+
+                        <div class="mb-3">
+                         <label for="country" class="form-label">Country</label><br>
+                         <input type="text" name="listing[country]"value="<%= listing.country %>" class="form-control">
+                         <div class="invalid-feedback">
+                         Please enter valid country name
+                        </div>
+                        </div>
+                <div>
+                <button class="btn btn-dark add-btn">EDIT</button>
+        </form> 
+        <script src="/js/script.js" ></script>
+
+</body>
+</html>
