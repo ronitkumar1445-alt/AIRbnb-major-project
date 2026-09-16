@@ -110,6 +110,6 @@ app.use((err,req,res,next)=>{
     let {statusCode=500,message="some went wrong"}=err;
     res.render("error.ejs",{message});
 });
-app.listen(8080, () => {
+app.listen(3030, () => {
     console.log('Server is running on port 8080');
 });
